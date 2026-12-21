@@ -44,12 +44,12 @@
 # print("c *= 1の結果は？")
 # print(c)
 
-# d = 24
-# print(type(d))
-# d /= 3
-# print("d /= 1の結果は？")
-# print(d)
-# print(type(d))
+d = 24
+print(type(d))
+d /= 3
+print("d /= 1の結果は？")
+print(d)
+print(type(d))
 
 # name_list = ["Yamada","Suzuki","Takahashi"]
 # print(name_list[0:2])
@@ -107,9 +107,11 @@ print("".join(words))        # => Pythonは楽しい
 print(" No".join(words))       # => Python は 楽しい
 
 # 数値のリストは str に変換してから結合する
-nums = [1, 2, 3]
+# nums = [1, 2, 3]
 print(",".join(str(n) for n in nums))
 # print(",".join(str(n) for n in nums))   # => 1,2,3
-
+nums = [9, 8, 7]
+print(nums.sort())
+print(nums)
 
 
